@@ -1,0 +1,19 @@
+version: "3.8"
+services:
+  issuer-api:
+    build: ./issuer-sdk
+    ports: ["5000:5000"]
+    environment:
+      - WALLET_ENCRYPTION_KEY=${WALLET_ENCRYPTION_KEY}
+  verifier-api:
+    build: ./verifier-lib
+    ports: ["5001:5001"]
+  postgres:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_DB: mahara
+      POSTGRES_USER: mahara
+      POSTGRES_PASSWORD: mahara
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+volumes: {pgdata:}

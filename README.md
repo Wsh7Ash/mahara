@@ -1,1 +1,1 @@
-# Mahara - Open-Source Skills Passport & Gig Economy Protocol
+# Mahara - Skills Passport & Gig Economy Protocol

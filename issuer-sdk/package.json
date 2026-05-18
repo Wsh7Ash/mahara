@@ -1,0 +1,14 @@
+{
+  "name": "@mahara/issuer-sdk",
+  "version": "0.1.0",
+  "main": "src/IssuerService.js",
+  "scripts": {
+    "start": "node src/api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "cors": "^2.8.0",
+    "did-jwt": "^8.0.0",
+    "uuid": "^9.0.0"
+  }
+}

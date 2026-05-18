@@ -1,0 +1,11 @@
+{
+  "name": "mahara",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Skills Passport & Gig Economy Protocol - W3C Verifiable Credentials + DIDs",
+  "scripts": {
+    "test": "jest",
+    "build": "tsc",
+    "lint": "eslint . --ext .ts"
+  }
+}

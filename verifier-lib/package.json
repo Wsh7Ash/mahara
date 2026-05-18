@@ -1,0 +1,12 @@
+{
+  "name": "@mahara/verifier-lib",
+  "version": "0.1.0",
+  "main": "src/Verifier.js",
+  "scripts": {
+    "start": "node src/api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "cors": "^2.8.0"
+  }
+}
